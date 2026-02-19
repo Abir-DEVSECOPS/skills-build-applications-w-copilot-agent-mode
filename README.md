@@ -4,7 +4,6 @@
 <img src="https://github.com/user-attachments/assets/1b3ea5df-f18d-4ed8-9ae6-f96dc1861818" alt="octofit-tracker" width="300"/>
 
 _Build an application with GitHub Copilot agent mode in less than an hour._
-
 ## Welcome
 
 People love how GitHub Copilot helps them write code faster and with fewer errors.
